@@ -1,36 +1,36 @@
 // Skills Section Logo's
-import htmlLogo from './assets/tech_logo/html.png';
-import cssLogo from './assets/tech_logo/css.png';
-import javascriptLogo from './assets/tech_logo/javascript.png';
-import reactjsLogo from './assets/tech_logo/reactjs.png';
-import reduxLogo from './assets/tech_logo/redux.png';
-import nextjsLogo from './assets/tech_logo/nextjs.png';
-import tailwindcssLogo from './assets/tech_logo/tailwindcss.png';
-import materialuiLogo from './assets/tech_logo/materialui.png';
-import nodejsLogo from './assets/tech_logo/nodejs.png';
-import mysqlLogo from './assets/tech_logo/mysql.png';
-import mongodbLogo from './assets/tech_logo/mongodb.png';
-import javaLogo from './assets/tech_logo/java.png';
-import typescriptLogo from './assets/tech_logo/typescript.png';
-import gitLogo from './assets/tech_logo/git.png';
-import githubLogo from './assets/tech_logo/github.png';
-import vscodeLogo from './assets/tech_logo/vscode.png';
-import postmanLogo from './assets/tech_logo/postman.png';
-import netlifyLogo from './assets/tech_logo/netlify.png';
-import postgreLogo from './assets/tech_logo/postgre.png';
+import htmlLogo from './assets/tech_logo/html.PNG';
+import cssLogo from './assets/tech_logo/css.PNG';
+import javascriptLogo from './assets/tech_logo/javascript.PNG';
+import reactjsLogo from './assets/tech_logo/reactjs.PNG';
+import reduxLogo from './assets/tech_logo/redux.PNG';
+import nextjsLogo from './assets/tech_logo/nextjs.PNG';
+import tailwindcssLogo from './assets/tech_logo/tailwindcss.PNG';
+import materialuiLogo from './assets/tech_logo/materialui.PNG';
+import nodejsLogo from './assets/tech_logo/nodejs.PNG';
+import mysqlLogo from './assets/tech_logo/mysql.PNG';
+import mongodbLogo from './assets/tech_logo/mongodb.PNG';
+import javaLogo from './assets/tech_logo/java.PNG';
+import typescriptLogo from './assets/tech_logo/typescript.PNG';
+import gitLogo from './assets/tech_logo/git.PNG';
+import githubLogo from './assets/tech_logo/github.PNG';
+import vscodeLogo from './assets/tech_logo/vscode.PNG';
+import postmanLogo from './assets/tech_logo/postman.PNG';
+import netlifyLogo from './assets/tech_logo/netlify.PNG';
+import postgreLogo from './assets/tech_logo/postgre.PNG';
 
 // Experience Section Logo's
-import newLogo from './assets/company_logo/newgen_logo.png';
+import newLogo from './assets/company_logo/newgen_logo.PNG';
 
 // Education Section Logo's
-import akgLogo from './assets/education_logo/akgec_logo.png';
-import slpsLogo from './assets/education_logo/slps_logo.png';
-import ingLogo from './assets/education_logo/ingraham_logo.png';
+import akgLogo from './assets/education_logo/akgec_logo.PNG';
+import slpsLogo from './assets/education_logo/slps_logo.PNG';
+import ingLogo from './assets/education_logo/ingraham_logo.PNG';
 
 // Project Section Logo's
-import chatbotLogo from './assets/work_logo/chatbot-logo.png';
-import videocallLogo from './assets/work_logo/videocall-logo.png';
-import blogLogo from './assets/work_logo/blog-logo.png';
+import chatbotLogo from './assets/work_logo/chatbot-logo.PNG';
+import videocallLogo from './assets/work_logo/videocall-logo.PNG';
+import blogLogo from './assets/work_logo/blog-logo.PNG';
 
 
 export const SkillsInfo = [
