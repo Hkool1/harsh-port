@@ -36,7 +36,7 @@ const About = () => {
           </h3>
 
           <p className="text-base sm:text-lg text-gray-400 leading-relaxed">
-            A passionate software professional with 2.5 years of hands-on
+            A passionate software professional with 3.9 years of hands-on
             experience in designing, developing, and implementing high-quality
             software solutions. Adept at collaborating with cross-functional
             teams to deliver client-focused applications that meet and exceed
@@ -44,7 +44,7 @@ const About = () => {
           </p>
 
           <a
-            href="https://drive.google.com/file/d/1GKL2RDJafxuPRVagLylLKHnjFdhLfB32/view"
+            href="https://drive.google.com/file/d/1671c8no7KAF0WD1QIYDdIO2Az95h6Fey/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-6 text-lg font-bold 
